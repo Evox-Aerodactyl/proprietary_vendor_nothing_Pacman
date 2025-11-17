@@ -43,5 +43,4 @@ PRODUCT_PACKAGES += \
     libntcamcore \
     libst_ns_models \
     libttm_nightsight \
-    libttm_nightsight_ae \
-    vendor.noth.hardware.camera-service
+    libttm_nightsight_ae
